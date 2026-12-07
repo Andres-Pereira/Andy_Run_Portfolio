@@ -11,7 +11,7 @@ export const LINKS = {
   linkedinHandle: '/in/andres-pereira-cossio',
   github: 'https://github.com/Andres-Pereira',
   calendar: 'https://calendar.app.google/ngXCfpDhtaeg5qgJ7',
-  cv: '#cv',
+  cv: { en: '/cv/Andres-Pereira-CV-EN.pdf', es: '/cv/Andres-Pereira-CV-ES.pdf' },
   servicesPdf: '#services-pdf',
 } as const;
 
