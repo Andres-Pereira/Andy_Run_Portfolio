@@ -24,6 +24,6 @@ export const STATS: { years: Stat; projects: Stat; hours: Stat } = {
   hours: { value: '1.2k', label: 'hours', sample: false },
 };
 
-export const CURRENTLY = 'Full-Stack Software Developer · Meta-DAO';
+export const CURRENTLY = 'Full-Stack Software Developer · Meta-Dao';
 
 export const CLIENTS: Client[] = Array.from({ length: 8 }, () => ({ sample: true }));

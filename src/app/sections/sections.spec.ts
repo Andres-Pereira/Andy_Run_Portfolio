@@ -84,8 +84,8 @@ describe('Projects', () => {
     await fixture.whenStable();
     const el = fixture.nativeElement as HTMLElement;
     const filters = [...el.querySelectorAll('.filters button')];
-    expect(filters.map(text)).toEqual(['All6', 'Web apps3', 'AI agents3']);
-    expect(el.querySelectorAll('.card').length).toBe(6);
+    expect(filters.map(text)).toEqual(['All10', 'Web apps6', 'AI agents3', 'Landing pages1']);
+    expect(el.querySelectorAll('.card').length).toBe(10);
 
     (filters[2] as HTMLButtonElement).click();
     fixture.detectChanges();
