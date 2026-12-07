@@ -145,3 +145,50 @@ h4 {
   font: 500 13px/1 var(--font-code);
   color: var(--glow);
 }
+.study-desc {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+.key-certs {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.key-certs li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cert-code {
+  font: 500 13px/1 var(--font-code);
+  letter-spacing: 0.02em;
+  color: var(--ember);
+}
+.cert-name {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--bone);
+}
+.cert-issuer {
+  font-size: 14px;
+  color: var(--fg-2);
+}
+.more-label {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-1);
+  font: 500 11px/1 var(--font-code);
+  letter-spacing: var(--tr-label);
+  text-transform: uppercase;
+  color: var(--fg-2);
+}
+.more-certs li {
+  padding: 10px 0;
+  font-size: 14px;
+  color: var(--fg-2);
+}

@@ -51,19 +51,31 @@
             <span class="bone">{{ studies.degree.institution }}</span>
             <span class="mono">{{ studies.degree.years }}</span>
           </div>
+          <p class="study-desc">{{ i18n.pick(studies.degree.desc) }}</p>
         </ar-card>
 
         <ar-card [eyebrow]="t.eduDipl" [heading]="t.eduUx">
           <span class="mono"
             >{{ studies.bootcamp.institution }} · {{ studies.bootcamp.years }}</span
           >
+          <p class="study-desc">{{ i18n.pick(studies.bootcamp.desc) }}</p>
         </ar-card>
 
-        <ar-card [eyebrow]="t.certs">
-          <ul class="rows">
+        <ar-card [eyebrow]="t.certs" glow>
+          <ul class="key-certs">
+            @for (c of studies.keyCertifications; track c.code) {
+              <li>
+                <span class="cert-code">{{ c.year }} · {{ c.code }}</span>
+                <span class="cert-name">{{ c.name }}</span>
+                <span class="cert-issuer">{{ c.issuer }}</span>
+              </li>
+            }
+          </ul>
+          <h5 class="more-label">{{ t.certsMore }}</h5>
+          <ul class="rows more-certs">
             @for (c of studies.certifications; track $index) {
               <li>
-                <span class="bone">{{ i18n.pick(c) }}</span>
+                <span>{{ i18n.pick(c) }}</span>
               </li>
             }
           </ul>

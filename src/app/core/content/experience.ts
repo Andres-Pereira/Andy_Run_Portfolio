@@ -71,24 +71,53 @@ export const JOBS: Job[] = [
   },
 ];
 
+export interface Study {
+  institution: string;
+  years: string;
+  desc: Bilingual;
+}
+
+export interface KeyCertification {
+  code: string;
+  year: string;
+  name: string;
+  issuer: string;
+}
+
 export const STUDIES: {
-  degree: { institution: string; years: string };
-  bootcamp: { institution: string; years: string };
+  degree: Study;
+  bootcamp: Study;
+  keyCertifications: KeyCertification[];
   certifications: Bilingual[];
   englishLevel: string;
 } = {
-  degree: { institution: 'Universidad Católica Boliviana', years: '2018 – 2024' },
-  bootcamp: { institution: 'Blumbit', years: '2024' },
+  degree: {
+    institution: 'Universidad Católica Boliviana',
+    years: '2018 – 2024',
+    desc: {
+      en: 'Computer science foundations through hands-on Scrum projects: C++, Java, JavaScript and C#, object-oriented programming, SOLID, UML and databases.',
+      es: 'Fundamentos de ciencias de la computación con proyectos prácticos en Scrum: C++, Java, JavaScript y C#, programación orientada a objetos, SOLID, UML y bases de datos.',
+    },
+  },
+  bootcamp: {
+    institution: 'Blumbit',
+    years: '2024',
+    desc: {
+      en: 'Full-stack web projects built hands-on with Angular and C#, plus SQL databases, MVC architecture, Git and Postman.',
+      es: 'Proyectos web full-stack construidos en la práctica con Angular y C#, además de bases de datos SQL, arquitectura MVC, Git y Postman.',
+    },
+  },
+  keyCertifications: [
+    { code: 'GH-600', year: '2026', name: 'GitHub Certified: Agentic AI Developer', issuer: 'GitHub' },
+    { code: 'AI-200', year: '2026', name: 'Azure AI Cloud Developer Associate', issuer: 'Microsoft' },
+    { code: 'AZ-900', year: '2026', name: 'Azure Fundamentals', issuer: 'Microsoft' },
+  ],
   certifications: [
-    { en: 'Angular – The Complete Guide · Udemy', es: 'Angular – The Complete Guide · Udemy' },
     {
       en: 'Microsoft Full-Stack Developer Professional Certificate · Coursera',
       es: 'Microsoft Full-Stack Developer Professional Certificate · Coursera',
     },
-    {
-      en: 'Azure AI Cloud Developer Associate (AI-200) · Microsoft',
-      es: 'Azure AI Cloud Developer Associate (AI-200) · Microsoft',
-    },
+    { en: 'Angular – The Complete Guide · Udemy', es: 'Angular – The Complete Guide · Udemy' },
     { en: 'Advanced C# .NET · Udemy', es: 'Curso de C# .NET Avanzado · Udemy' },
     {
       en: 'Complete N8N and AI Automation Masterclass · Udemy',
@@ -99,8 +128,6 @@ export const STUDIES: {
       es: 'MCP Crash Course: Complete Model Context Protocol in a Day · Udemy',
     },
     { en: 'Claude Design Fundamentals · Udemy', es: 'Claude Design Fundamentals · Udemy' },
-    { en: 'Azure Fundamentals (AZ-900) · Microsoft', es: 'Azure Fundamentals (AZ-900) · Microsoft' },
-    { en: 'Agentic AI Developer (GH-600) · GitHub', es: 'Agentic AI Developer (GH-600) · GitHub' },
   ],
   englishLevel: 'C1',
 };
